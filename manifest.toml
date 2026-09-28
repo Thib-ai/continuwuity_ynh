@@ -7,7 +7,7 @@ name = "Continuwuity"
 description.en = "Community-driven Matrix homeserver in Rust, continuation of conduwuit"
 description.fr = "Serveur Matrix écrit en Rust, continuation de conduwuit, maintenue par la communauté"
 
-version = "26.9.0~ynh1"
+version = "26.9.1~ynh1"
 
 maintainers = ["thibaultmol"]
 
@@ -70,10 +70,10 @@ ram.runtime = "200M"
         in_subdir = false
         extract = false
         rename = "continuwuity"
-        amd64.url = "https://forgejo.ellis.link/continuwuation/continuwuity/releases/download/v26.9.0/conduwuit-linux-static-amd64"
-        amd64.sha256 = "a90983ceed7c1b9dcb4eb2bf54fe54712fa61ace05e34451b8246b6b1debfa4d"
-        arm64.url = "https://forgejo.ellis.link/continuwuation/continuwuity/releases/download/v26.9.0/conduwuit-linux-static-arm64"
-        arm64.sha256 = "87d1869a50db2981b4fbff513137a0b1bf270976877e6ec8f39369aefabceadd"
+        amd64.url = "https://forgejo.ellis.link/continuwuation/continuwuity/releases/download/v26.9.1/conduwuit-linux-static-amd64"
+        amd64.sha256 = "7beff208482cf9c7bb35c4a393cb7a7b2f241d2e2c0c7fe3c0b6a8d4add6b2d7"
+        arm64.url = "https://forgejo.ellis.link/continuwuation/continuwuity/releases/download/v26.9.1/conduwuit-linux-static-arm64"
+        arm64.sha256 = "f70e20f17a3032b37db3f00eee3814b125dd0f9ab8c5dc72812c8264dc2548c5"
         autoupdate.strategy = "latest_forgejo_release"
         autoupdate.asset.amd64 = "^conduwuit-linux-static-amd64$"
         autoupdate.asset.arm64 = "^conduwuit-linux-static-arm64$"
